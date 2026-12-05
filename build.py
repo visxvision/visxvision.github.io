@@ -66,13 +66,7 @@ ICON = {
 }
 
 MARK = (
-    '<svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true">'
-    '<path d="M4.5 24V6.5M4.5 24h20" stroke="currentColor" stroke-opacity=".24" '
-    'stroke-width="1.3" fill="none" stroke-linecap="round"/>'
-    '<circle cx="10.2" cy="18.6" r="3.1" fill="#2a4fc4"/>'
-    '<circle cx="18.6" cy="11" r="2.4" fill="#0d7367"/>'
-    '<circle cx="21.6" cy="19.6" r="1.7" fill="#95570f"/>'
-    "</svg>"
+    '<img src="assets/img/favicon.png" alt="Logo of VisXVision workshop" width="34" height="26" viewBox="0 0 28 28" aria-hidden="true">'
 )
 
 
