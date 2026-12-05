@@ -875,10 +875,10 @@ EVENTS = [
             "intro": [
                 "All submissions should be formatted in the VGTC conference paper "
                 "style. Suitable templates, in LaTeX and Word, can be downloaded from "
-                "the VGTC publications page. The submission itself must be a PDF. "
+                "the <a href='https://tc.computer.org/vgtc/publications/conference/'>VGTC publications page</a>. The submission itself must be a PDF. "
                 "Authors may choose to reveal their names (single-blind) or submit "
                 "anonymously (double-blind).",
-                "To submit, create an account in PCS and choose VGTC → VIS 2026 → "
+                "To submit, create an account in <a href='https://new.precisionconference.com/user/login'>PCS paper submission system</a> and choose VGTC → VIS 2026 → "
                 "VIS 2026 VisXVision. Please clarify whether you are submitting a "
                 "research/position-focused or a replication-focused paper.",
                 "We plan to publish accepted papers in the IEEE digital library, "
