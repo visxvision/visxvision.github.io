@@ -93,7 +93,7 @@ def head(title, desc, prefix, canonical, extra_ld=""):
 <meta property="og:url" content="{canonical}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c1428">
-<link rel="icon" href="{prefix}assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{prefix}assets/img/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -901,7 +901,7 @@ def make_favicon():
         '<circle cx="20.6" cy="17.6" r="1.5" fill="#e0a34a"/>'
         "</svg>"
     )
-    write("assets/img/favicon.svg", svg)
+    write("assets/img/favicon.png", png)
 
 
 def main():
