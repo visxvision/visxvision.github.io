@@ -890,24 +890,9 @@ def make_dotfield():
     write("assets/img/dotfield.svg", svg)
 
 
-def make_favicon():
-    svg = (
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">'
-        '<rect width="28" height="28" rx="6" fill="#0c1428"/>'
-        '<path d="M6 21V8M6 21h16" stroke="#ffffff" stroke-opacity=".28" stroke-width="1.4" '
-        'stroke-linecap="round"/>'
-        '<circle cx="11.5" cy="16.8" r="2.7" fill="#6b8cff"/>'
-        '<circle cx="18.4" cy="10.6" r="2.1" fill="#3fbfa8"/>'
-        '<circle cx="20.6" cy="17.6" r="1.5" fill="#e0a34a"/>'
-        "</svg>"
-    )
-    write("assets/img/favicon.png", png)
-
-
 def main():
     print("Building VisXVision site…")
     make_dotfield()
-    make_favicon()
 
     write("index.html", build_event(CURRENT, True, "index.html", ""))
     for ev in EVENTS:
