@@ -10,6 +10,7 @@ Old WordPress site: **https://visxvision.com/**
 index.html            the current edition (updated till IEEE VIS 2026)
 about.html            the series history
 archive.html          every edition since 2017
+research.html         workshop papers and relevant publications
 events/*.html         one page per past edition
 visxvision-2026.ics   calendar file for the current edition
 sitemap.xml           generated
@@ -28,6 +29,7 @@ To edit and update, please use `content.py`:
 - `CURRENT_SLUG` — which edition appears on the homepage
 - `ABOUT_SERIES`, `ABOUT_GOALS` — the series copy, used on the homepage and about page
 - `HISTORY` — the year-by-year milestones on the about page
+- `RESEARCH_PROCEEDINGS`, `RESEARCH_RECENT`, `RESEARCH_PAST` — workshop papers and publications
 - `ORGANIZERS`, `ADVISORS`, `PAST_ORGANIZERS`, `AFFILIATED`, `PAST_AFFILIATED`
 - `EVENTS` — one dict per edition, in chronological order
 
