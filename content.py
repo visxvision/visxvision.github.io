@@ -9,13 +9,13 @@ EVENTS and flip CURRENT_SLUG; then re-run `python3 build.py`.
 SITE = {
     "title": "VisXVision",
     "tagline": "Vision science × data visualization",
-    "domain": "visxvision.com",
+    "domain": "visxvision.github.io",
     "description": (
         "VisXVision is a workshop series on the intersection of vision science "
         "and data visualization, held with IEEE VIS, the Vision Sciences Society "
         "(VSS), and OPAM."
     ),
-    "research_url": "https://visxvision.com/research/",
+    "research_url": "https://visxvision.github.io/research.html",
     "twitter": "https://twitter.com/visxvision",
     "vis_url": "https://ieeevis.org/",
     "vss_url": "https://www.visionsciences.org/",
@@ -967,3 +967,131 @@ EVENTS = [
         },
     },
 ]
+
+RESEARCH_PROCEEDINGS = [
+    {
+        "title": "Ten Years Later: Replicating Two Color Discrimination Studies",
+        "url": "https://arxiv.org/abs/2608.24789",
+        "kind": "Replication",
+        "authors": "Shadmaan Hye, Andrew M. McNutt, Katherine E. Isaacs",
+    },
+    {
+        "title": "Are Average Estimates in Line Graphs Biased Toward Areas of Higher Variability?",
+        "url": "https://arxiv.org/abs/2611.19601",
+        "kind": "Replication",
+        "authors": "Sheng Long",
+    },
+    {
+        "title": "Evaluating Just Noticeable Differences in Layered Opacity Visualizations",
+        "url": "https://arxiv.org/abs/2610.04192",
+        "kind": "Replication",
+        "authors": "Caterina Ponti, Shano Liang, Lane Harrison, Alark Joshi",
+    },
+    {
+        "title": "Can a Neural Encoding Model Replicate an fMRI Visualization Study?",
+        "url": "https://arxiv.org/abs/2609.15685",
+        "kind": "Replication",
+        "authors": "Erfan Nasirzadeh Orang, Zack While",
+    },
+    {
+        "title": "How Title Framing Influences Pattern Identification in Line Charts?",
+        "url": "https://arxiv.org/abs/2609.17455",
+        "kind": "Research",
+        "authors": "Jasmine Lim, Tapendra Pandey, Arran Zeyu Wang, Sungahn Ko, Ghulam Jilani Quadri",
+    },
+    {
+        "title": "Visual Embellishments are Potential Distractions in Double-Column Reading",
+        "url": "https://arxiv.org/abs/2609.22477",
+        "kind": "Research",
+        "authors": "Songwen Hu, Chase Stokes, Marti Hearst, Cindy Xiong Bearfield",
+    },
+    {
+        "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+        "url": "https://arxiv.org/abs/2608.10195",
+        "kind": "Research",
+        "authors": "Sudhanva Manjunath Athreya, Sai Phani Kumar Malladi",
+    },
+]
+
+RESEARCH_RECENT = [
+    ("A Novel Lens on Metacognition in Visualization",
+     "https://dl.acm.org/doi/full/10.1145/3706598.3714400"),
+    ("Affective Color Scales for Colormap Data Visualizations",
+     "https://ieeexplore.ieee.org/abstract/document/11273003"),
+    ("Bridging Network Science and Vision Science: Mapping Perceptual Mechanisms to Network Visualization Tasks",
+     "https://ieeexplore.ieee.org/abstract/document/10884913"),
+    ("Characterizing Visualization Perception with Psychological Phenomena: Uncovering the Role of Subitizing in Data Visualization",
+     "https://ieeexplore.ieee.org/abstract/document/11261851"),
+    ("Perceptual and Cognitive Foundations of Information Visualization",
+     "https://www.annualreviews.org/content/journals/10.1146/annurev-vision-110323-110009"),
+    ("Tell Me Without Telling Me: Two-Way Prediction of Visualization Literacy and Visual Attention",
+     "https://ieeexplore.ieee.org/abstract/document/11270014"),
+    ("The Hue-Man Factor: An Empirical Evaluation of Visualization Perception and Accessibility Across Color Vision Profiles",
+     "https://ieeexplore.ieee.org/abstract/document/11268348")
+]
+
+RESEARCH_PAST = [
+    ("Ensembles and Scene Statistics", [
+        ("The Nature of Correlation Perception in Scatterplots",
+         "https://visxvision.com/wp-content/uploads/2017/08/correl-pbr-b-rr.pdf"),
+        ("On the Prospects for a Science of Visualization",
+         "https://visxvision.com/wp-content/uploads/2017/08/sciofvis-rr.pdf"),
+        ("The Perception of Correlation in Scatterplots",
+         "https://visxvision.com/wp-content/uploads/2017/08/correl-rb.pdf"),
+        ("Perception of Average Value in Multiclass Scatterplots",
+         "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4007001/"),
+        ("Four Types of Ensemble Coding in Data Visualizations",
+         "http://jov.arvojournals.org/article.aspx?articleid=2504104"),
+        ("Ranking Visualizations of Correlation Using Weber’s Law",
+         "https://visxvision.com/wp-content/uploads/2017/08/06875978.pdf"),
+        ("The Connected Scatterplot for Presenting Paired Time Series",
+         "https://visxvision.com/wp-content/uploads/2017/08/harozkosara2016scatterplot.pdf"),
+        ("Comparing Averages in Time Series Data",
+         "https://visxvision.com/wp-content/uploads/2017/08/p1095-correll.pdf")
+    ]),
+    ("Peripheral Vision", [
+        ("Capabilities and Limitations of Peripheral Vision",
+         "https://visxvision.com/wp-content/uploads/2017/08/ruth_peripheral.pdf"),
+    ]),
+    ("Memorability & Recall", [
+        ("What Makes a Visualization Memorable?",
+         "http://ieeexplore.ieee.org/abstract/document/6634103/"),
+        ("Beyond Memorability",
+         "https://vcg.seas.harvard.edu/content/3-publications/20150101-beyond-memorability-visualization-recognition-and-recall/2015_beyond.pdf"),
+        ("ISOTOPE Visualization – Working Memory, Performance, and Engagement with Pictographics",
+         "https://visxvision.com/wp-content/uploads/2017/08/p1191-haroz.pdf")
+    ]),
+    ("Color Perception", [
+        ("Modeling Color Differences for Visualization Design",
+         "http://cmci.colorado.edu/visualab/papers/colordiff_vis2017.pdf")
+    ]),
+    ("Affective Cognition", [
+        ("Influencing Visual Judgement through Affective Priming",
+         "https://visxvision.com/wp-content/uploads/2017/08/p2949-harrison.pdf")
+    ]),
+    ("Grouping and Segmentation", [
+        ("Redundant Encoding Strengthens Segmentation and Grouping in Visual Displays of Data",
+         "https://visxvision.com/wp-content/uploads/2017/08/nothelfer-gleicher-franconeri-jep-hpp-2017.pdf"),
+        ("Perceptual Biases in Font Size as a Data Encoding",
+         "https://visxvision.com/wp-content/uploads/2017/08/07968319.pdf")
+    ]),
+    ("Motion and Animation", [
+        ("The Not-so-Staggering Effect of Staggered Animated Transitions on Visual Tracking",
+         "https://visxvision.com/wp-content/uploads/2017/08/06876010.pdf"),
+        ("Obscuring Length Changes During Animated Motion",
+         "https://visxvision.com/wp-content/uploads/2017/08/siggraph-04-hrv.pdf")
+    ]),
+    ("Perception – Theories and Models", [
+        ("Internal vs. External Information in Visual Perception",
+         "https://visxvision.com/wp-content/uploads/2017/08/sg02-rr.pdf"),
+        ("The Management of Visual Attention in Graphic Displays",
+         "https://visxvision.com/wp-content/uploads/2017/08/mgmtvisattn-rr.pdf"),
+        ("The Modeling and Control of Visual Perception",
+         "https://visxvision.com/wp-content/uploads/2017/08/imocs-rr.pdf"),
+        ("From Vision Science to Data Science: Applying Perception to Problems in Big Data",
+         "https://visxvision.com/wp-content/uploads/2017/08/changetal.pdf")
+    ])
+]
+
+RESEARCH_MORE_URL = "http://visperception.com/"
+RESEARCH_CONTACT = "visxvision@gmail.com"

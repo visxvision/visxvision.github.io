@@ -17,7 +17,8 @@ import re
 
 from content import (ABOUT_GOALS, ABOUT_SERIES, ADVISORS, AFFILIATED,
                      CURRENT_SLUG, EVENTS, HISTORY, ORGANIZERS, PAST_AFFILIATED,
-                     PAST_ORGANIZERS, SITE)
+                     PAST_ORGANIZERS, RESEARCH_CONTACT, RESEARCH_MORE_URL,
+                     RESEARCH_PAST, RESEARCH_PROCEEDINGS, RESEARCH_RECENT, SITE)
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 YEAR_ORDER = sorted(EVENTS, key=lambda e: (e["date_iso"], e["slug"]))
@@ -110,6 +111,7 @@ def nav(prefix, active=""):
       {a(prefix + "index.html", '<span class="nav-long">Current edition</span><span class="nav-short">Current</span>', "home")}
       {a(prefix + "archive.html", "Archive", "archive")}
       {a(prefix + "about.html", "About", "about")}
+      {a(prefix + "research.html", "Research", "research")}
       <a class="nav-cta" href="{prefix}index.html#cfp">Call for Papers</a>
     </nav>
   </div>
@@ -757,6 +759,71 @@ def build_about():
     )
 
 
+def build_research():
+    def paper_list(papers):
+        return "".join(
+            f'<li><a href="{html.escape(url, quote=True)}">{esc(title)}</a></li>'
+            for title, url in papers
+        )
+
+    proceedings = "".join(
+        f"""<li>
+  <a href="{html.escape(paper["url"], quote=True)}">{esc(paper["title"])}</a>
+  <span class="dim">({esc(paper["kind"])})</span>
+  <br><span class="dim">{esc(paper["authors"])}</span>
+</li>"""
+        for paper in RESEARCH_PROCEEDINGS
+    )
+    past = "".join(
+        f"""<ul class="plain-list">{paper_list(papers)}</ul>"""
+        for heading, papers in RESEARCH_PAST
+    )
+
+    title = "Research — VisXVision"
+    desc = ("Workshop papers and selected publications at the intersection of "
+            "vision science and data visualization.")
+    return (
+        head(title, desc, "", f"https://{SITE['domain']}/research.html")
+        + nav("", "research")
+        + f"""<div class="wrap narrow" id="main">
+  <div class="page-head">
+    <p class="eyebrow">Research</p>
+    <h1>Research at the intersection of vision science and visualization</h1>
+    <p class="standfirst">A collection of workshop papers and peer-reviewed work
+       showing how visualization and vision science advance each other.</p>
+  </div>
+
+  <div class="prose">
+    <section class="papersec">
+      <p class="eyebrow">Workshop papers &amp; proceedings</p>
+      <h2>VisXVision@VIS 2026</h2>
+      <p>Starting at IEEE VIS 2026, accepted papers of VisXVision@VIS are included
+         in the IEEE Digital Library proceedings, with DOIs assigned to individual
+         papers. Author-specified non-archival papers are not included.</p>
+      <ul class="plain-list">{proceedings}</ul>
+    </section>
+
+    <section class="papersec">
+      <p class="eyebrow">Relevant publications</p>
+      <h2>Recent work (2025–present)</h2>
+      <ul class="plain-list">{paper_list(RESEARCH_RECENT)}</ul>
+    </section>
+
+    <section class="papersec">
+      <h2>Even more…</h2>
+      <p>Find more VisXVision papers at
+         <a href="{html.escape(RESEARCH_MORE_URL, quote=True)}">VisPerception.com</a>,
+         curated by James Scott-Brown.</p>
+      <p>If you have a relevant publication you’d like to be featured, email
+         <a href="mailto:{html.escape(RESEARCH_CONTACT, quote=True)}">{esc(RESEARCH_CONTACT)}</a>.</p>
+    </section>
+  </div>
+</div>
+"""
+        + footer("")
+    )
+
+
 def _ics_escape(text):
     return (text.replace("\\", "\\\\").replace(";", "\\;")
                 .replace(",", "\\,").replace("\n", "\\n"))
@@ -806,7 +873,12 @@ def make_ics(ev):
 
 
 def build_sitemap():
-    urls = [("index.html", 1.0), ("archive.html", 0.8), ("about.html", 0.7)]
+    urls = [
+        ("index.html", 1.0),
+        ("archive.html", 0.8),
+        ("about.html", 0.7),
+        ("research.html", 0.7),
+    ]
     for ev in reversed(YEAR_ORDER):
         if ev["slug"] != CURRENT_SLUG:
             urls.append((f'events/{ev["slug"]}.html', 0.6))
@@ -898,6 +970,7 @@ def main():
         )
     write("archive.html", build_archive())
     write("about.html", build_about())
+    write("research.html", build_research())
     write("404.html", build_404())
     write("sitemap.xml", build_sitemap())
     write("robots.txt", build_robots())
