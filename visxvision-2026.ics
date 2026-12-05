@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VisXVision//Workshop series//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-vis@visxvision.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261109T130000Z
+DTEND:20261109T163000Z
+SUMMARY:VisXVision — IEEE VIS 2026 workshop
+LOCATION:Hall Essex South\, Boston\, Massachusetts
+DESCRIPTION:Back at IEEE VIS after three years\, with a keynote\, two pape
+ r sessions\, lightning talks\, and a panel. Program and call for papers: 
+ https://visxvision.com/
+URL:https://visxvision.com/
+END:VEVENT
+END:VCALENDAR
