@@ -221,7 +221,7 @@ def sec_about(ev, is_current, prefix=""):
     if is_current:
         body = "".join(f"<p>{p}</p>" for p in ABOUT_SERIES)
         goals = "".join(
-            f"<li><b>{esc(t)}</b><span>{esc(d)}</span></li>" for t, d in ABOUT_GOALS
+            f"<p>{p}</p>" for p in ABOUT_GOALS
         )
         return f"""<section class="sec" id="about">
   <p class="eyebrow">About the series</p>
@@ -546,7 +546,6 @@ def build_event(ev, is_current, filename, prefix):
         parts.append(
             f"""<section class="sec" id="organizers">
   <p class="eyebrow">Organizers</p>
-  <h2>Who runs the workshop</h2>
   {mini_grid(ORGANIZERS)}
   <h3>Advisory board</h3>
   {mini_grid(ADVISORS)}
@@ -639,10 +638,9 @@ def build_archive():
         + f"""<div class="wrap" id="main">
   <div class="archive-head">
     <p class="eyebrow">Archive</p>
-    <h1>Every edition since 2017</h1>
-    <p>Twelve events across IEEE VIS, the Vision Sciences Society annual meeting, and
-       OPAM. Each one has its own page with speakers, programs, and schedules where
-       they were recorded.</p>
+    <h1>Past events since 2017</h1>
+    <p>Twelve events across IEEE VIS, the Vision Sciences Society (VSS) annual meeting, and
+       OPAM.</p>
   </div>
   <ol class="timeline">
     {"".join(items)}
@@ -658,7 +656,7 @@ def build_archive():
 def build_about():
     mission = "".join(f"<p>{p}</p>" for p in ABOUT_SERIES)
     goals = "".join(
-        f"<li><b>{esc(t)}</b><span>{esc(d)}</span></li>" for t, d in ABOUT_GOALS
+        f"<p>{p}</p>" for p in ABOUT_GOALS
     )
     history = "".join(
         f"""<li class="hist-item">
@@ -703,7 +701,7 @@ def build_about():
         + f"""<div class="wrap narrow" id="main">
   <div class="page-head">
     <p class="eyebrow">About the series</p>
-    <h1>Vision science and visualization, in the same room</h1>
+    <h1>Briding vision science with visualization research toghether</h1>
     <p class="standfirst">VisXVision is a workshop series for researchers who study how
        people read data — from either side of the disciplinary line. It has run with
        IEEE VIS, the Vision Sciences Society, and OPAM since 2017.</p>
@@ -720,13 +718,9 @@ def build_about():
 
     <section class="sec">
       <p class="eyebrow">History</p>
-      <h2>How the series grew</h2>
+      <h2>Timeline</h2>
       <ol class="hist">{history}</ol>
-    </section>
-
-    <section class="sec">
-      <p class="eyebrow">Editions</p>
-      <h2>Every event, in order</h2>
+      <h2>Past Events</h2>
       {editions}
     </section>
 
@@ -740,7 +734,6 @@ def build_about():
 
     <section class="sec">
       <p class="eyebrow">Past organizers</p>
-      <h2>People who built the earlier editions</h2>
       <p class="sub">Affiliations are as of the time each person organized an edition.</p>
       <ul class="plain-list">{past}</ul>
     </section>

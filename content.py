@@ -28,9 +28,8 @@ ABOUT_SERIES = [
     "VisXVision brings together two communities that study the same thing from "
     "opposite directions. Vision scientists ask how the human visual system "
     "extracts information from a display; visualization researchers design those "
-    "displays and need to know what people actually see, remember, and decide. "
-    "The gap between those two questions is where this workshop lives.",
-
+    "displays and need to know what people actually see, remember, and decide.",
+    
     "The series started in May 2017 as an informal satellite meeting at the Vision "
     "Sciences Society, organized by a small group of researchers who kept citing "
     "each other. It grew into a peer-reviewed workshop at IEEE VIS in 2019 in "
@@ -41,22 +40,9 @@ ABOUT_SERIES = [
 ]
 
 ABOUT_GOALS = [
-    ("Give visualization theory an empirical floor.",
-     "Claims about encodings, aesthetics, and chart design are claims about human "
-     "perception and cognition. We want those claims tested with the methods that "
-     "vision science already has, rather than settled by convention."),
-    ("Give vision science real problems.",
-     "Charts are a strange and useful stimulus class: dense, semantic, and made by "
-     "people who care about a specific decision. They raise questions about "
-     "ensemble coding, attention, color, and memory that lab stimuli rarely do."),
-    ("Make findings hold up.",
-     "Since 2026 the workshop has explicitly invited replication papers. A "
-     "carefully executed failure to replicate is a contribution, and we review it "
-     "on the transparency of the process rather than the p-value of the outcome."),
-    ("Build the next generation of the field.",
-     "Every edition is deliberately structured to put students and newcomers in "
-     "the same room as established researchers from both communities, through "
-     "lightning talks, poster sessions, and long breaks."),
+    "Vision science provides an empirical basis for techniques and design practices in visualization, including what data features people attend to, what statistics viewers extract,  what they ultimately remember.",
+    "Visualization provides real world problems for vision scientists to investigate, including color perception, pop-out, and salience. Help us explore and promote this promising research partnership!",
+    "This website is a place for sharing the latest relevant publications, conference events, and collaborative efforts between these two communities."
 ]
 
 ORGANIZERS = [
@@ -818,9 +804,9 @@ EVENTS = [
             "sub": "Ways to Ground Theory, Methods, and Reliability of Visualization · 10:30 – 11:30 AM",
             "items": [
                 {"name": "Zoya Bylinskii", "affil": "Perceptual Insights Inc.", "link": "http://zoyathinks.com/"},
-                {"name": "Sandra Bae", "affil": "University of Utah", "link": "https://sandrabae.github.io/"},
+                {"name": "Sandra Bae", "affil": "University of Arizona", "link": "https://sandrabae.github.io/"},
                 {"name": "Michael Correll", "affil": "Northeastern University", "link": "https://correll.io/"},
-                {"name": "Zach Cutler", "affil": "University of Minnesota", "link": "https://zach-cutler.com/"},
+                {"name": "Zach Cutler", "affil": "University of Utah", "link": "https://zach-cutler.com/"},
                 {"name": "Lonni Besançon", "affil": "Linköping University · remote", "link": "https://lonnibesancon.me/"},
             ],
         },
