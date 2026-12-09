@@ -845,7 +845,7 @@ EVENTS = [
             },
         ],
         "schedule": {
-            "heading": "Program and schedule",
+            "heading": "Time and location",
             "caption": "Monday, November 9, 2026 · Hall Essex South · all times EST",
             "rows": [
                 {"time": "8:00", "what": "Welcome and opening remarks", "kind": "admin"},

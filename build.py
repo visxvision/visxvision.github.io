@@ -225,13 +225,12 @@ def sec_about(ev, is_current, prefix=""):
         )
         return f"""<section class="sec" id="about">
   <p class="eyebrow">About the series</p>
-  <h2>What VisXVision is, and why it exists</h2>
   {body}
-  <h3>What we are trying to do</h3>
+  <p class="eyebrow">Our goals</p>
   <ul class="goals">
     {goals}
   </ul>
-  <p class="sec-more"><a href="{prefix}about.html">The full history, and everyone involved &rarr;</a></p>
+  <p class="sec-more"><a href="{prefix}about.html">Archive of past events and organizers &rarr;</a></p>
 </section>"""
     body = "".join(f"<p>{p}</p>" for p in ev.get("about", []))
     return f"""<section class="sec" id="about">
@@ -557,11 +556,11 @@ def build_event(ev, is_current, filename, prefix):
         feature = is_current and g["heading"].lower().startswith("keynote")
         parts.append(sec_people(g, slugify(g["heading"]), feature=feature))
 
-    if ev.get("talks"):
-        parts.append(sec_program(ev))
-
     if ev.get("schedule"):
         parts.append(sec_schedule(ev))
+
+    if ev.get("talks"):
+        parts.append(sec_program(ev))
 
     if ev.get("panel"):
         parts.append(sec_people(ev["panel"], slugify(ev["panel"]["heading"])))
